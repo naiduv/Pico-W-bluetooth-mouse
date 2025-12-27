@@ -1,4 +1,4 @@
-# Pico BLE Mouse Remote
+# Pico BLE Mouse 
 
 A simple Bluetooth Low Energy (BLE) example using a Raspberry Pi Pico W to control your Windows PC mouse wirelessly!
 
