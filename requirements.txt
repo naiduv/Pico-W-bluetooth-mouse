@@ -1,0 +1,4 @@
+# Windows BLE Client dependencies
+bleak>=0.21.0
+pyautogui>=0.9.54
+
